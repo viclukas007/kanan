@@ -1,0 +1,25 @@
+{
+  "name": "kanan-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/generar.mjs",
+    "preview": "node tools/servir.mjs 4320",
+    "revisar": "node tools/revisar.mjs",
+    "probar": "node tools/probar.mjs",
+    "responsivo": "node tools/responsivo.mjs",
+    "imagenes": "node tools/imagenes.mjs",
+    "fuentes": "node tools/fuentes.mjs",
+    "og": "node tools/og.mjs"
+  },
+  "devDependencies": {
+    "@phosphor-icons/core": "^2.1.1",
+    "esbuild": "^0.28.2",
+    "fontverter": "^2.1.0",
+    "puppeteer-core": "^26.3.0",
+    "sharp": "^0.35.6"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1"
+  }
+}

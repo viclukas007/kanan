@@ -1,0 +1,5 @@
+node_modules/
+dist/
+revision/
+# Cabinet Grotesk (Fontshare FF EULA): no se publica el archivo de la fuente; el sitio la carga desde api.fontshare.com
+public/fonts/cabinet-grotesk-*
